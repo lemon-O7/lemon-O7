@@ -2,25 +2,23 @@
 
 Machine Learning Practitioner who likes to build stuff and fix stuff.
 
----
-
 ## About Me
 
 - 🎓 Machine Learning Practitioner
 - 🔧 I enjoy building small, useful things and figuring out how they work
 - 📍 Always tinkering with something new
 
----
-
 ## What I'm Working On
 
-Right now I'm learning Python more seriously — focused on building towards **Machine Learning** with libraries like **NumPy**, **Pandas**, and **Others**.
+Currently deepening my Python skills for Machine Learning, working with NumPy, Pandas, and Matplotlib.
 
-A couple of mini projects I've built recently:
-- 📋 **Coding Tracker** — a CRUD app to track coding sessions and progress
-- 💰 **Personal Finance Tracker** — a CRUD app to log and manage personal expenses
+**🖐️ Hand Gesture Recognition (Python, CNN)**
+An accessibility-focused project that lets visually impaired users train a gesture model tailored to their own camera setup. A voice narrator guides them to keep their hand in frame, and recognized gestures can trigger real actions.
+`Python` `TensorFlow/Keras` `OpenCV`
 
----
+**🌳 ScopeLab (Decision Trees)**
+A decision tree visualizer for exploring how trees split and behave across different datasets. Still early — shaping up as a hands-on tool for understanding decision tree logic visually.
+`Python` `Scikit-learn` `Matplotlib`
 
 ## 🌫️ SmartAQI
 
@@ -28,23 +26,19 @@ A couple of mini projects I've built recently:
 - 🧬 Enter your age and respiratory conditions to get personalized tips
 - 😷 Tells you things like whether to wear a mask or avoid going outside
 
-
 ## Tools & Stack
 
 ```
 Languages     →  C++, Python, SQL, JavaScript, HTML, CSS, LaTeX
-Frameworks    →  Flask 
-Libraries     →  NumPy, Pandas, MatPlotlib
+Frameworks    →  Flask
+Libraries     →  NumPy, Pandas, Matplotlib
 Tools         →  Git, GitHub
 ```
 
----
-
 ## Get In Touch
 
-- 💼 https://www.linkedin.com/in/sarthakupad/
+- 💼 [LinkedIn](https://www.linkedin.com/in/sarthakupad/)
 - 📬 upadhyaysarthak2007@gmail.com
 
 ---
-
 *Thanks for stopping by.*
