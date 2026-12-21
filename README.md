@@ -36,7 +36,7 @@ Flask · FastAPI · Next.js · PostgreSQL · Git · Docker
 
 ## Outside the code
 
-Technical Domain Co-Lead of the GeeksforGeeks Campus Body at MITS Gwalior, leading 11 first- and second-year members. The sheets and forms we built capture 80+ members and have taken 300+ event registrations.
+Technical Domain Co-Lead of the GeeksforGeeks Campus Body at MITS Gwalior. The sheets and forms we built capture 80+ members and have taken 300+ event registrations.
 
 244 problems solved on LeetCode, with a 216-day streak.
 
