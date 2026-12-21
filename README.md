@@ -2,7 +2,7 @@
 
 Second-year B.Tech Information Technology at MITS Gwalior, building applied machine learning.
 
-I like problems where the model has to survive contact with the real world: air that changes every hour, gestures read off a webcam, more papers published than anyone can read.
+I like problems where the model has to survive contact with the real world: air that changes every hour, gestures read off a webcam.
 
 **Looking for an AI/ML internship for summer 2027.**
 
